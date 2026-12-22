@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Радио Купол — мультимедийная история (2047)</title>
+  <style>
+    :root {
+      --bg: #0b1114;
+      --surface: #121b20;
+      --border: #22323b;
+      --text: #e6ecee;
+      --muted: #98aab3;
+      --amber: #e6a856;
+      --red: #e05a47;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.72;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 32px;
+      margin-bottom: 40px;
+    }
+    .kicker {
+      color: var(--amber);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 10px 0 12px;
+      font-size: 40px;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+    .lead { color: var(--muted); font-size: 18px; margin: 0; }
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin: 32px 0 48px;
+    }
+    @media (max-width: 720px) { .media-grid { grid-template-columns: 1fr; } }
+    .media-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .media-box h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .media-box p { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+    audio, video { width: 100%; border-radius: 6px; outline: none; }
+    .scene {
+      margin-bottom: 56px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid var(--border);
+    }
+    .scene:last-of-type { border-bottom: none; }
+    .scene-meta {
+      font-size: 12px;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+    }
+    h2 { margin: 6px 0 18px; font-size: 26px; color: #ffffff; }
+    figure { margin: 0 0 22px; }
+    figure img {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+      border: 1px solid var(--border);
+    }
+    figcaption {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .prose p { font-size: 17px; margin: 0 0 16px; color: #dce4e8; }
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">2047 · Мультимедийная история · Итоговый проект</div>
+      <h1>Радио Купол: последний эфир</h1>
+      <p class="lead">История одного утреннего выпуска, который прервала разгерметизация сектора «Восток-4». Текст, пять иллюстраций, аудиосцена 38 с и кинотизер 19 с.</p>
+    </header>
+
+    <section class="media-grid">
+      <div class="media-box">
+        <h3>Кинотизер · 19 секунд</h3>
+        <p>Полноэкранный кинотизер Full HD 24 кадра в секунду из видеоклипов Wan 2.2, крупных планов, фоли-эффектов и саб-баса.</p>
+        <video controls preload="metadata" poster="media/01_dome_dawn.jpg">
+          <source src="media/radio_kupol_trailer_19s.mp4" type="video/mp4">
+        </video>
+        <h3>Аудиосцена · 38 секунд</h3>
+        <p>Запись эфира «Радио Купол»: спокойное начало, сигнал тревоги, система оповещения и обрыв связи.</p>
+        <audio controls preload="metadata">
+          <source src="media/radio_kupol_audio_38s.mp3" type="audio/mpeg">
+          <source src="media/radio_kupol_audio_38s.wav" type="audio/wav">
+        </audio>
+      </div>
+    </section>
+
+    <main>
+
+    <article class="scene">
+      <div class="scene-meta">Глава 1</div>
+      <h2>Граница из пыли и стекла</h2>
+      <figure>
+        <img src="media/01_dome_dawn.jpg" alt="Граница из пыли и стекла">
+        <figcaption>Климатический купол на рассвете посреди пылевой бури 2047 года</figcaption>
+      </figure>
+      <div class="prose">
+        <p>В 2047 году рассвет над пустыней приходил не со светом, а с жёлто-рыжей мглой. За пределами старого геодезического купола уже третьи сутки не утихала пылевая буря, а внешние датчики держали отметку плюс пятьдесят один градус. Жить там было нельзя, но под шестиугольными панелями стекла город давно привык к ровному шуму вентиляции и искусственному бризу.</p>
+        <p>На самой вершине купола, едва заметный в плотной пыли, горел янтарный маяк. Под ним светились окна входного узла, а чуть глубже в жилом кольце располагалась небольшая студия городской станции «Радио Купол». Каждое утро в семь сорок здесь начинался выпуск новостей, погоды и расписания открытых секторов — голос, к которому жители относились как к части самого воздуха.</p>
+      </div>
+    </article>
+    <article class="scene">
+      <div class="scene-meta">Глава 2</div>
+      <h2>Утренний эфир</h2>
+      <figure>
+        <img src="media/02_studio_calm.jpg" alt="Утренний эфир">
+        <figcaption>Ведущая Елена в студии «Радио Купол»: спокойный утренний эфир при тёплой янтарной лампе</figcaption>
+      </figure>
+      <div class="prose">
+        <p>Ведущая Елена была ИИ-диктором, но за годы работы её голос стал для горожан почти родным. За дуговым окном студии стелилась тяжёлая охра бури, а на столе мягко светила круглая янтарная лампа эфира. Елена поправила уровень на пульте и открыла канал на городскую частоту.</p>
+        <p>«Доброе утро, Купол! Вы слушаете “Радио Купол”, семь сорок две, — прозвучал в приёмниках её тёплый, спокойный голос под мягкий утренний фон. — Снаружи плюс пятьдесят один и пылевая буря, а у нас плюс двадцать два. Оранжерейный сектор сегодня открыт до…»</p>
+      </div>
+    </article>
+    <article class="scene">
+      <div class="scene-meta">Глава 3</div>
+      <h2>Сбой в секторе «Восток-4»</h2>
+      <figure>
+        <img src="media/03_studio_alarm.jpg" alt="Сбой в секторе «Восток-4»">
+        <figcaption>Елена продолжает эфир в момент тревоги под красным аварийным маяком</figcaption>
+      </figure>
+      <div class="prose">
+        <p>Договорить она не успела. Утреннюю подложку перебил резкий двухтоновый сигнал тревоги, повторившийся три раза подряд. Тёплая янтарная лампа на тумбе мигнула и погасла, а на левой стене вспыхнул жёсткий красный аварийный маяк. За треугольными рамами окна пылевой поток потемнел и ударил в стекло сильнее.</p>
+        <p>В эфир автоматически врезался низкий, абсолютно бесстрастный синтезированный голос системы оповещения купола: «Внимание. Разгерметизация сектора Восток-четыре. Давление падает. Всем жителям немедленно пройти к шлюзам». Сквозь пульт уже тянулся глухой низкочастотный гул несущей конструкции.</p>
+      </div>
+    </article>
+    <article class="scene">
+      <div class="scene-meta">Глава 4</div>
+      <h2>Путь к шлюзам</h2>
+      <figure>
+        <img src="media/04_corridor_breach.jpg" alt="Путь к шлюзам">
+        <figcaption>Коридор сектора «Восток-4»: трещина в потолке и выход к круглому шлюзу</figcaption>
+      </figure>
+      <div class="prose">
+        <p>В техническом коридоре у внешнего контура сектора «Восток-4» верхняя стеклянная панель не выдержала перепада давления. По изогнутому потолку стремительно побежала тонкая сетка трещин, и внутрь посыпалась горячая рыжая пыль. На тяжёлой круглой двери герметичного шлюза мигал красный огонь, а по коридору к нему уже спешил силуэт дежурного инженера.</p>
+        <p>Автоматический протокол требовал отключить городское вещание и освободить резервный канал, но Елена не закрыла микрофон. Она видела, как на индикаторах сектора скачет давление, и её голос впервые потерял привычную ровность: «Друзья, это не учения. Сохраняйте спокойствие, идите к ближайшему шлюзу. Я остаюсь в эфире, я…»</p>
+      </div>
+    </article>
+    <article class="scene">
+      <div class="scene-meta">Глава 5</div>
+      <h2>Остаётся только маяк</h2>
+      <figure>
+        <img src="media/05_dome_blackout.jpg" alt="Остаётся только маяк">
+        <figcaption>Обесточенный купол в пылевой мгле и слабый сигнал маяка на мачте</figcaption>
+      </figure>
+      <div class="prose">
+        <p>На последнем слове глухой стон стального каркаса перешёл в короткий тяжёлый удар. Цифровой сигнал споткнулся, и передача оборвалась в плотный всплеск помех. В студии, в коридорах нижнего кольца и за входными створками купола одновременно погасли все огни.</p>
+        <p>В густой сумеречной буре массивный силуэт купола полностью растворился в темноте. Только на самой вершине тонкой радиомачты, на автономном резерве питания, продолжал слабо пульсировать одинокий янтарный маяк. Сквозь затихающий шум эфира в пустоту уходил редкий сигнал в один килогерц — единственный знак того, что станция ещё может подать голос.</p>
+      </div>
+    </article>
+    </main>
+
+    <footer>
+      <span>Автор проекта: Хоанг Ван Куан, группа N4156c · ИТМО</span>
+    </footer>
+  </div>
+</body>
+</html>
